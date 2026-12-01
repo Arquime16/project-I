@@ -1,5 +1,22 @@
-/* fixes.css - enhanced layout and alignment fixes */
+CSS Consolidation Changes
+========================
 
+Scope
+-----
+The contents of fixes.css were moved into styles.css. The responsive
+stylesheets and normalize.css remain separate.
+
+1. index.html
+-------------
+Removed this stylesheet reference:
+
+- <link href="stylecss/allstyles.css/fixes.css" rel="stylesheet" type="text/css">
+
+2. stylecss/allstyles.css/styles.css
+------------------------------------
+Appended the following CSS from fixes.css:
+
+/* Layout fixes previously in fixes.css */
 /* Fix logo container consistently centered */
 /* #logo {
   position: relative !important;
@@ -84,7 +101,7 @@ video {
   border-radius: 5px !important;
   margin-top: 30px !important;
   overflow: auto !important;
-} 
+}
 
 /* Hamburger and close button alignment */
 /* .hamburguer, .close {
@@ -119,9 +136,9 @@ nav a:hover, nav a:focus {
   color: black !important;
   background-color: greenyellow !important;
   background-image: url(https://assets.codepen.io/296057/lil-bluedots.png) !important;
-} 
+}
 
-/* Responsive improvements 
+/* Responsive improvements
 @media (max-width: 360px) {
   .main-container {
     grid-template-columns: 1fr !important;
@@ -146,4 +163,6 @@ nav a:hover, nav a:focus {
   }
 }*/
 
-
+3. stylecss/allstyles.css/fixes.css
+------------------------------------
+Deleted after its CSS was moved into styles.css.
